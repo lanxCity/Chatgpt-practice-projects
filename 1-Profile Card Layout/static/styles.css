@@ -1,0 +1,91 @@
+/* reset styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    height: 100vh;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* main styling */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.card {
+    width: calc(100% -2rem);
+    max-width: 400px;
+    text-align: center;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    box-shadow: 2px 2px 16px rgb(8, 172, 172);
+}
+
+.card img {
+    max-width: 100px;
+    border-radius: 50%;
+    border: 1px solid #00bcd4;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    letter-spacing: -1px;
+}
+
+.card p {
+    color: #666;
+
+}
+
+.card ul {
+    display: flex;
+    justify-content: space-around;
+    padding: 0.5rem 0;
+    width: 100%;
+}
+
+.card li a {
+    background-color: aqua;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease-in;
+    color: #333;
+    font-size: 1.1rem;
+    transform: scale(1);
+    display: inline-block;
+}
+
+.card li a:hover {
+    background-color: #00bcd4;
+    color: #fff;
+    transform: scale(1.2);
+}
